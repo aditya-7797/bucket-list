@@ -120,8 +120,8 @@ export const SubPointItem: React.FC<SubPointItemProps> = ({
             flex: 1,
             fontSize: 14,
             fontWeight: 500,
-            color: subPoint.completed ? 'var(--text-muted)' : 'var(--text-primary)',
-            textDecoration: subPoint.completed ? 'line-through' : 'none',
+            color: 'var(--text-primary)',
+            textDecoration: 'none',
             transition: 'all 0.2s',
           }}
         >
